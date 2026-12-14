@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A.I Modest Wear | Luxury Modest Fashion</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#100e0b;color:#f8f3e9;font-family:Arial,sans-serif}
+header{padding:20px 6%;display:flex;justify-content:space-between;
+align-items:center;border-bottom:1px solid #b99555}
+.logo{color:#d8b46c;font-size:22px;font-weight:bold;letter-spacing:2px}
+nav a{color:#f8f3e9;text-decoration:none;margin-left:17px;font-size:14px}
+.hero{text-align:center;padding:100px 15px 90px;
+background:linear-gradient(120deg,#17130e,#302416,#100e0b)}
+.hero .eyebrow{color:#d8b46c;letter-spacing:5px;font-size:13px;margin-bottom:22px}
+.hero h1{font-size:clamp(36px,7vw,65px);color:#e3c17e;letter-spacing:3px}
+.hero h2{font-size:21px;font-weight:normal;margin:17px 0}
+.hero p{color:#d1c8b8;line-height:1.8}
+.btn{display:inline-block;background:#d8b46c;color:#17130e;
+padding:14px 25px;text-decoration:none;font-weight:bold;
+border-radius:3px;margin-top:25px;border:0;cursor:pointer}
+.section{padding:60px 6%}
+.section h2{text-align:center;color:#e3c17e;margin-bottom:14px}
+.intro{text-align:center;color:#c9c0b1;margin-bottom:30px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px}
+.product{background:#211d17;border:1px solid #51432c;border-radius:7px;
+overflow:hidden;text-align:center;padding-bottom:18px}
+.product img{width:100%;height:260px;object-fit:cover;display:block}
+.product h3{font-size:16px;margin:14px 5px 5px}
+.product p{color:#d8b46c;font-size:13px}
+.product button{background:#d8b46c;color:#17130e;border:0;
+padding:10px 17px;margin-top:12px;cursor:pointer;font-weight:bold;border-radius:3px}
+.about{text-align:center;background:#1b1711;line-height:1.9}
+.about p{max-width:650px;margin:12px auto;color:#d1c8b8}
+.contact{text-align:center}
+footer{text-align:center;padding:25px;background:#090807;color:#bdb3a3;font-size:13px}
+.cart{position:fixed;right:15px;bottom:15px;background:#d8b46c;color:#17130e;
+padding:13px 18px;border-radius:30px;font-weight:bold;text-decoration:none;z-index:5}
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+nav a{margin:0 7px}
+.hero{padding-top:65px}
+.product img{height:230px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">A.I MODEST WEAR</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <p class="eyebrow">WELCOME TO A.I MODEST WEAR</p>
+  <h1>LUXURY MODEST FASHION</h1>
+  <h2>Elegance • Class • Confidence</h2>
+  <p class="gold">Quality You Can Trust.</p>
+  <p>Discover timeless elegance through beautiful modest fashion.</p>
+  <a href="#collection" class="btn">EXPLORE COLLECTION</a>
+</section>
+
+<section class="section" id="collection">
+  <h2>Our Collection</h2>
+  <p class="intro">Explore our latest modest fashion arrivals.</p>
+  <div class="products" id="products"></div>
+</section>
+
+<section class="section about" id="about">
+  <h2>About A.I Modest Wear</h2>
+  <p>
+    Welcome to A.I Modest Wear, your destination for elegant
+    and quality modest fashion. We are committed to bringing
+    you beautiful styles with quality you can trust.
+  </p>
+  <p style="color:#d8b46c">Quality You Can Trust.</p>
+</section>
+
+<section class="section contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Visit us at Kwari Market.</p>
+  <p style="margin-top:12px">For orders and enquiries, contact us on WhatsApp.</p>
+  <a class="btn" href="https://wa.me/2348143798987"
+     target="_blank" rel="noopener">
+    CHAT WITH US ON WHATSAPP
+  </a>
+</section>
+
+<footer>
+  © 2026 A.I Modest Wear. All Rights Reserved.
+  <p style="margin-top:8px">Quality You Can Trust.</p>
+</footer>
+
+<a class="cart" id="cartLink" href="https://wa.me/2348143798987"
+   target="_blank" rel="noopener">
+  WhatsApp Order (<span id="cartCount">0</span>)
+</a>
+
+<script>
+const products = [
+"https://i.ibb.co/TMy45tRS/IMG-20261214-WA0007.jpg",
+"https://i.ibb.co/xSJzPx3z/IMG-20261214-WA0006.jpg",
+"https://i.ibb.co/KYcKGqp/IMG-20261214-WA0005.jpg",
+"https://i.ibb.co/HLDwcwNN/IMG-20261214-WA0004.jpg",
+"https://i.ibb.co/MkR68Twz/IMG-20261214-WA0003.jpg",
+"https://i.ibb.co/65F3YvG/IMG-20261214-WA0001.jpg",
+"https://i.ibb.co/Q7JRZL2H/IMG-20261214-WA0002.jpg",
+
+"https://i.ibb.co/YFRT7wG7/IMG-20261214-WA0000.jpg",
+"https://i.ibb.co/VYsp27QB/IMG-20261214-WA0022.jpg",
+"https://i.ibb.co/KxvvYvw1/IMG-20261214-WA0021.jpg",
+"https://i.ibb.co/W4083Zyf/IMG-20261214-WA0020.jpg",
+"https://i.ibb.co/tTSSgGvF/IMG-20261214-WA0019.jpg",
+"https://i.ibb.co/20tzcgtt/IMG-20261214-WA0016.jpg",
+"https://i.ibb.co/bgP8mpGG/IMG-20261214-WA0015.jpg",
+"https://i.ibb.co/1tHFhgQc/IMG-20261214-WA0014.jpg",
+"https://i.ibb.co/S4yr2KKR/IMG-20261214-WA0013.jpg",
+"https://i.ibb.co/R4S5ntGq/IMG-20261214-WA0012.jpg",
+"https://i.ibb.co/6JWMv0sV/IMG-20261214-WA0011.jpg",
+"https://i.ibb.co/M5ZCM1bF/IMG-20261214-WA0010.jpg",
+"https://i.ibb.co/TMffv367/IMG-20261214-WA0009.jpg",
+"https://i.ibb.co/2H7DHR8/IMG-20261214-WA0008.jpg",
+"https://i.ibb.co/8Rk2Xz7/IMG-20261214-WA0007.jpg",
+"https://i.ibb.co/200s9L2B/IMG-20261214-WA0006.jpg",
+"https://i.ibb.co/DfsjWcyQ/IMG-20261214-WA0005.jpg",
+"https://i.ibb.co/7tcw01g7/IMG-20261214-WA0004.jpg",
+"https://i.ibb.co/RpJqNpHC/IMG-20261214-WA0003.jpg",
+"https://i.ibb.co/cX2X9yL2/IMG-20261214-WA0002.jpg",
+"https://i.ibb.co/hRJ2pZWw/IMG-20261214-WA0013.jpg",
+"https://i.ibb.co/TM7t1ynh/IMG-20261214-WA0015.jpg",
+"https://i.ibb.co/W47kW3SY/IMG-20261214-WA0014.jpg"
+];
+
+let cart = [];
+
+const container = document.getElementById("products");
+
+products.forEach((image, index) => {
+  const number = index + 1;
+  const card = document.createElement("div");
+  card.className = "product";
+
+  const photo = document.createElement("img");
+  photo.src = image;
+  photo.alt = "A.I Modest Wear product " + number;
+  photo.loading = "lazy";
+
+  const title = document.createElement("h3");
+  title.textContent = "Product " + String(number).padStart(2, "0");
+
+  const price = document.createElement("p");
+  price.textContent = "Contact for price";
+
+  const button = document.createElement("button");
+  button.textContent = "Order on WhatsApp";
+  button.addEventListener("click", () => addToCart(number));
+
+  card.append(photo, title, price, button);
+  container.appendChild(card);
+});
+
+function addToCart(number) {
+  cart.push("Product " + String(number).padStart(2, "0"));
+  document.getElementById("cartCount").textContent = cart.length;
+
+  const message = "Hello A.I Modest Wear. I want to order:\n" +
+    cart.map((item, index) => (index + 1) + ". " + item).join("\n");
+
+  document.getElementById("cartLink").href =
+    "https://wa.me/2348143798987?text=" + encodeURIComponent(message);
+}
+</script>
+
+</body>
+</html>
