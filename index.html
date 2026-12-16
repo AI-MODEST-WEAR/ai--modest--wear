@@ -4,182 +4,417 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A.I Modest Wear | Luxury Modest Fashion</title>
-
+<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="A.I Modest Wear - Quality you can trust. Luxury modest fashion at Kwari Market.">
+<title>A.I MODEST WEAR | Luxury Collection</title>
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://i.ibb.co">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#100e0b;color:#f8f3e9;font-family:Arial,sans-serif}
-header{padding:20px 6%;display:flex;justify-content:space-between;
-align-items:center;border-bottom:1px solid #b99555}
-.logo{color:#d8b46c;font-size:22px;font-weight:bold;letter-spacing:2px}
-nav a{color:#f8f3e9;text-decoration:none;margin-left:17px;font-size:14px}
-.hero{text-align:center;padding:100px 15px 90px;
-background:linear-gradient(120deg,#17130e,#302416,#100e0b)}
-.hero .eyebrow{color:#d8b46c;letter-spacing:5px;font-size:13px;margin-bottom:22px}
-.hero h1{font-size:clamp(36px,7vw,65px);color:#e3c17e;letter-spacing:3px}
-.hero h2{font-size:21px;font-weight:normal;margin:17px 0}
-.hero p{color:#d1c8b8;line-height:1.8}
-.btn{display:inline-block;background:#d8b46c;color:#17130e;
-padding:14px 25px;text-decoration:none;font-weight:bold;
-border-radius:3px;margin-top:25px;border:0;cursor:pointer}
-.section{padding:60px 6%}
-.section h2{text-align:center;color:#e3c17e;margin-bottom:14px}
-.intro{text-align:center;color:#c9c0b1;margin-bottom:30px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px}
-.product{background:#211d17;border:1px solid #51432c;border-radius:7px;
-overflow:hidden;text-align:center;padding-bottom:18px}
-.product img{width:100%;height:260px;object-fit:cover;display:block}
-.product h3{font-size:16px;margin:14px 5px 5px}
-.product p{color:#d8b46c;font-size:13px}
-.product button{background:#d8b46c;color:#17130e;border:0;
-padding:10px 17px;margin-top:12px;cursor:pointer;font-weight:bold;border-radius:3px}
-.about{text-align:center;background:#1b1711;line-height:1.9}
-.about p{max-width:650px;margin:12px auto;color:#d1c8b8}
-.contact{text-align:center}
-footer{text-align:center;padding:25px;background:#090807;color:#bdb3a3;font-size:13px}
-.cart{position:fixed;right:15px;bottom:15px;background:#d8b46c;color:#17130e;
-padding:13px 18px;border-radius:30px;font-weight:bold;text-decoration:none;z-index:5}
-@media(max-width:600px){
-header{flex-direction:column;gap:15px}
-nav a{margin:0 7px}
-.hero{padding-top:65px}
-.product img{height:230px}
-}
+:root{--bg:#090909;--panel:#151515;--gold:#d4af37;--light:#f5e6b3;--muted:#aaa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif}
+header{background:linear-gradient(135deg,#080808,#29200c);padding:22px 15px;text-align:center;border-bottom:1px solid var(--gold)}
+.logo{font-family:Georgia,serif;color:var(--gold);font-size:29px;font-weight:bold;letter-spacing:2px}
+.tagline{color:var(--light);font-size:12px;letter-spacing:3px;margin-top:8px}
+header p{color:#ddd;font-size:13px}
+.top-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}
+.top-actions button,.gold-btn{background:var(--gold);color:#111;border:0;padding:11px 16px;border-radius:25px;font-weight:bold;cursor:pointer}
+.hero{padding:38px 16px;text-align:center;background:radial-gradient(ellipse at center,#33270e 0%,#111 48%,#080808 100%)}
+.hero h1{font-family:Georgia,serif;color:var(--gold);font-size:30px;margin:0 0 12px}
+.hero p{color:#ddd;line-height:1.6}
+.hero .gold-btn{margin-top:10px}
+.section{padding:20px 13px;max-width:1200px;margin:auto}
+.section-title{text-align:center;color:var(--gold);font-family:Georgia,serif;font-size:24px;margin:12px 0 18px}
+.search-wrap{max-width:600px;margin:0 auto 18px}
+.search-wrap input{width:100%;padding:13px;border:1px solid var(--gold);border-radius:25px;background:#171717;color:white;font-size:15px;outline:none}
+.categories{display:flex;gap:9px;overflow-x:auto;padding:5px 0 15px;scrollbar-width:thin}
+.categories button{white-space:nowrap;border:1px solid var(--gold);background:#171717;color:var(--light);padding:10px 15px;border-radius:22px;cursor:pointer}
+.categories button.active,.categories button:hover{background:var(--gold);color:#111}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.product{background:var(--panel);border:1px solid #4b3b15;border-radius:12px;overflow:hidden}
+.product img{width:100%;height:210px;object-fit:cover;display:block;background:#222}
+.product-info{padding:11px}
+.product-info h3{font-size:14px;color:var(--light);margin:0 0 7px}
+.product-info p{font-size:12px;color:var(--muted);margin:0 0 10px}
+.product-actions{display:flex;gap:6px}
+.product-actions button{flex:1;padding:9px 5px;border:0;border-radius:7px;font-size:11px;font-weight:bold;cursor:pointer}
+.order{background:var(--gold);color:#111}
+.add{background:#292929;color:var(--light);border:1px solid var(--gold)!important}
+.empty{text-align:center;color:var(--muted);padding:30px}
+.cart-panel{display:none;background:#181818;border:1px solid var(--gold);border-radius:12px;padding:15px;margin:10px 0 20px}
+.cart-panel.show{display:block}
+.cart-item{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #444;padding:9px 0;font-size:13px}
+.cart-item button{background:#522;color:white;border:0;border-radius:5px;padding:5px 8px}
+.cart-order{width:100%;margin-top:12px}
+.about{background:#151515;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);text-align:center;padding:25px 15px;line-height:1.8}
+.about h2{color:var(--gold);font-family:Georgia,serif}
+footer{text-align:center;padding:22px 12px;color:#aaa;font-size:12px;line-height:1.8}
+footer strong{color:var(--gold)}
+.float-wa{position:fixed;right:15px;bottom:18px;background:#168b48;color:white;text-decoration:none;padding:13px 16px;border-radius:30px;font-weight:bold;box-shadow:0 3px 15px #000;z-index:5}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.product img{height:260px}.hero h1{font-size:42px}}
+@media(min-width:950px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 </head>
-
 <body>
-
 <header>
   <div class="logo">A.I MODEST WEAR</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#collection">Collection</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="tagline">LUXURY MODEST FASHION</div>
+  <p>Elegance • Class • Confidence</p>
+  <div class="top-actions">
+    <button onclick="showCart()">🛒 My Cart (<span id="cartCount">0</span>)</button>
+    <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">🛍️ Shop Now</button>
+  </div>
 </header>
 
-<section class="hero" id="home">
-  <p class="eyebrow">WELCOME TO A.I MODEST WEAR</p>
-  <h1>LUXURY MODEST FASHION</h1>
-  <h2>Elegance • Class • Confidence</h2>
-  <p class="gold">Quality You Can Trust.</p>
-  <p>Discover timeless elegance through beautiful modest fashion.</p>
-  <a href="#collection" class="btn">EXPLORE COLLECTION</a>
+<section class="hero">
+  <h1>Discover Your Elegance</h1>
+  <p>Luxury modest fashion for every occasion.<br>Quality you can trust.</p>
+  <button class="gold-btn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">EXPLORE COLLECTION ✨</button>
 </section>
 
-<section class="section" id="collection">
-  <h2>Our Collection</h2>
-  <p class="intro">Explore our latest modest fashion arrivals.</p>
-  <div class="products" id="products"></div>
-</section>
+<main class="section" id="products">
+  <h2 class="section-title">🛍️ Our Luxury Collection</h2>
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="🔎 Search products..." oninput="renderProducts()">
+  </div>
+  <div class="categories" id="categories"></div>
+  <div class="cart-panel" id="cartPanel">
+    <h3 style="color:var(--gold)">🛒 Your Shopping Cart</h3>
+    <div id="cartItems"></div>
+    <button class="gold-btn cart-order" onclick="checkout()">📲 Order Cart on WhatsApp</button>
+  </div>
+  <div class="grid" id="productGrid"></div>
+</main>
 
-<section class="section about" id="about">
-  <h2>About A.I Modest Wear</h2>
-  <p>
-    Welcome to A.I Modest Wear, your destination for elegant
-    and quality modest fashion. We are committed to bringing
-    you beautiful styles with quality you can trust.
-  </p>
-  <p style="color:#d8b46c">Quality You Can Trust.</p>
-</section>
-
-<section class="section contact" id="contact">
-  <h2>Contact Us</h2>
-  <p>Visit us at Kwari Market.</p>
-  <p style="margin-top:12px">For orders and enquiries, contact us on WhatsApp.</p>
-  <a class="btn" href="https://wa.me/2348143798987"
-     target="_blank" rel="noopener">
-    CHAT WITH US ON WHATSAPP
-  </a>
+<section class="about">
+  <h2>✨ A.I MODEST WEAR</h2>
+  <p>Quality You Can Trust</p>
+  <p>📍 Kwari Market, Kano</p>
+  <p>💬 WhatsApp: 08143798987</p>
+  <p>🛍️ Your destination for luxury modest fashion.</p>
 </section>
 
 <footer>
-  © 2026 A.I Modest Wear. All Rights Reserved.
-  <p style="margin-top:8px">Quality You Can Trust.</p>
+  <strong>A.I MODEST WEAR</strong><br>
+  Quality You Can Trust<br>
+  © <span id="year"></span> All Rights Reserved.
 </footer>
 
-<a class="cart" id="cartLink" href="https://wa.me/2348143798987"
-   target="_blank" rel="noopener">
-  WhatsApp Order (<span id="cartCount">0</span>)
-</a>
+<a class="float-wa" href="https://wa.me/2348143798987" target="_blank">💬 WhatsApp</a>
 
 <script>
-const products = [
-"https://i.ibb.co/TMy45tRS/IMG-20261214-WA0007.jpg",
-"https://i.ibb.co/xSJzPx3z/IMG-20261214-WA0006.jpg",
-"https://i.ibb.co/KYcKGqp/IMG-20261214-WA0005.jpg",
-"https://i.ibb.co/HLDwcwNN/IMG-20261214-WA0004.jpg",
-"https://i.ibb.co/MkR68Twz/IMG-20261214-WA0003.jpg",
-"https://i.ibb.co/65F3YvG/IMG-20261214-WA0001.jpg",
-"https://i.ibb.co/Q7JRZL2H/IMG-20261214-WA0002.jpg",
+const WA_NUMBER = "2348143798987";
 
-"https://i.ibb.co/YFRT7wG7/IMG-20261214-WA0000.jpg",
-"https://i.ibb.co/VYsp27QB/IMG-20261214-WA0022.jpg",
-"https://i.ibb.co/KxvvYvw1/IMG-20261214-WA0021.jpg",
-"https://i.ibb.co/W4083Zyf/IMG-20261214-WA0020.jpg",
-"https://i.ibb.co/tTSSgGvF/IMG-20261214-WA0019.jpg",
-"https://i.ibb.co/20tzcgtt/IMG-20261214-WA0016.jpg",
-"https://i.ibb.co/bgP8mpGG/IMG-20261214-WA0015.jpg",
-"https://i.ibb.co/1tHFhgQc/IMG-20261214-WA0014.jpg",
-"https://i.ibb.co/S4yr2KKR/IMG-20261214-WA0013.jpg",
-"https://i.ibb.co/R4S5ntGq/IMG-20261214-WA0012.jpg",
-"https://i.ibb.co/6JWMv0sV/IMG-20261214-WA0011.jpg",
-"https://i.ibb.co/M5ZCM1bF/IMG-20261214-WA0010.jpg",
-"https://i.ibb.co/TMffv367/IMG-20261214-WA0009.jpg",
-"https://i.ibb.co/2H7DHR8/IMG-20261214-WA0008.jpg",
-"https://i.ibb.co/8Rk2Xz7/IMG-20261214-WA0007.jpg",
-"https://i.ibb.co/200s9L2B/IMG-20261214-WA0006.jpg",
-"https://i.ibb.co/DfsjWcyQ/IMG-20261214-WA0005.jpg",
-"https://i.ibb.co/7tcw01g7/IMG-20261214-WA0004.jpg",
-"https://i.ibb.co/RpJqNpHC/IMG-20261214-WA0003.jpg",
-"https://i.ibb.co/cX2X9yL2/IMG-20261214-WA0002.jpg",
-"https://i.ibb.co/hRJ2pZWw/IMG-20261214-WA0013.jpg",
-"https://i.ibb.co/TM7t1ynh/IMG-20261214-WA0015.jpg",
-"https://i.ibb.co/W47kW3SY/IMG-20261214-WA0014.jpg"
+const products = [
+/* LUXURY VEIL */
+{category:"Luxury Veil",images:[
+"https://i.ibb.co/3yYzNRNp/IMG-20261215-WA0024.jpg",
+"https://i.ibb.co/BKNG1pZ8/IMG-20261215-WA0022.jpg",
+"https://i.ibb.co/QFnVSSbx/IMG-20261215-WA0021.jpg",
+"https://i.ibb.co/HTQ0Jmb4/IMG-20261215-WA0020.jpg",
+"https://i.ibb.co/s91hYktG/IMG-20261214-WA0033.jpg",
+"https://i.ibb.co/0R33QbrS/IMG-20261214-WA0032.jpg",
+"https://i.ibb.co/s9sGgkTF/IMG-20261214-WA0031.jpg",
+"https://i.ibb.co/ynJhtWdK/IMG-20261215-WA0037.jpg",
+"https://i.ibb.co/MxPQ12Bv/IMG-20261215-WA0039.jpg",
+"https://i.ibb.co/NgMVnpJ2/IMG-20261215-WA0040.jpg",
+"https://i.ibb.co/tpwQV8Tx/IMG-20261214-WA0030.jpg",
+"https://i.ibb.co/ksJ0kPzw/IMG-20261215-WA0034.jpg",
+"https://i.ibb.co/ks1J6ym9/IMG-20261215-WA0036.jpg",
+"https://i.ibb.co/1JsFyd3k/IMG-20261215-WA0038.jpg",
+"https://i.ibb.co/jZ6cfQbN/IMG-20261215-WA0030.jpg",
+"https://i.ibb.co/KpXw419k/IMG-20261215-WA0032.jpg",
+"https://i.ibb.co/KpMrMZDM/IMG-20261215-WA0031.jpg",
+"https://i.ibb.co/d4R8SPNG/IMG-20261215-WA0035.jpg",
+"https://i.ibb.co/H1YfmBd/IMG-20261215-WA0029.jpg",
+"https://i.ibb.co/zVwXyx84/IMG-20261215-WA0027.jpg",
+"https://i.ibb.co/My3kLSr5/IMG-20261215-WA0033.jpg",
+"https://i.ibb.co/XxLGFYX9/IMG-20261215-WA0026.jpg",
+"https://i.ibb.co/JFMLPWb6/IMG-20261215-WA0025.jpg",
+"https://i.ibb.co/60wM8cC0/IMG-20261215-WA0028.jpg",
+"https://i.ibb.co/NgT3k1kX/IMG-20261215-WA0023.jpg",
+"https://i.ibb.co/xKRZ8qZK/IMG-20261208-WA0003.jpg",
+"https://i.ibb.co/JwcMnS13/IMG-20261208-WA0002.jpg",
+"https://i.ibb.co/6RsHQW0p/IMG-20261208-WA0001.jpg",
+"https://i.ibb.co/NgqGX4Tm/IMG-20261208-WA0000.jpg",
+"https://i.ibb.co/DHkfrFF4/IMG-20261207-WA0009.jpg",
+"https://i.ibb.co/dsCDfDvb/IMG-20261207-WA0008.jpg",
+"https://i.ibb.co/39DFpFxk/IMG-20261207-WA0006.jpg",
+"https://i.ibb.co/Xf52yhM6/IMG-20261210-WA0014.jpg",
+"https://i.ibb.co/dJpn22dN/IMG-20261210-WA0016.jpg",
+"https://i.ibb.co/7tCzbwxm/IMG-20261207-WA0005.jpg",
+"https://i.ibb.co/mkhcxh2/IMG-20261210-WA0012.jpg",
+"https://i.ibb.co/nqvyMZdk/IMG-20261208-WA0008.jpg",
+"https://i.ibb.co/rRVD1TBj/IMG-20261208-WA0009.jpg",
+"https://i.ibb.co/4nvnk7q9/IMG-20261210-WA0010.jpg",
+"https://i.ibb.co/gF7N5Y1K/IMG-20261208-WA0006.jpg",
+"https://i.ibb.co/3YWMf2hT/IMG-20261208-WA0007.jpg",
+"https://i.ibb.co/Kz74nSbQ/IMG-20261208-WA0004.jpg",
+"https://i.ibb.co/8nnfdvs4/IMG-20261208-WA0005.jpg",
+"https://i.ibb.co/3991hB9x/IMG-20261210-WA0020.jpg",
+"https://i.ibb.co/60ssyNRg/IMG-20261210-WA0021.jpg",
+"https://i.ibb.co/21QfBbDC/IMG-20261210-WA0022.jpg",
+"https://i.ibb.co/9HyDhtpr/IMG-20261210-WA0017.jpg",
+"https://i.ibb.co/QvfbQh2F/IMG-20261210-WA0018.jpg",
+"https://i.ibb.co/CKt2G8Cf/IMG-20261210-WA0019.jpg",
+"https://i.ibb.co/G3M8PWFT/IMG-20261214-WA0016.jpg",
+"https://i.ibb.co/PsJdcvZp/IMG-20261215-WA0017.jpg",
+"https://i.ibb.co/HLBjB5Fq/IMG-20261215-WA0019.jpg",
+"https://i.ibb.co/k254N23Q/IMG-20261215-WA0095.jpg",
+"https://i.ibb.co/6JtyWRS5/IMG-20261210-WA0023.jpg",
+"https://i.ibb.co/WpMXPYmh/IMG-20261210-WA0024.jpg",
+"https://i.ibb.co/qY6c43rv/IMG-20261210-WA0025.jpg",
+"https://i.ibb.co/K4P0V81/IMG-20261210-WA0026.jpg",
+"https://i.ibb.co/ZzN593rH/IMG-20261214-WA0012.jpg",
+"https://i.ibb.co/b5mRZWhC/IMG-20261214-WA0015.jpg",
+"https://i.ibb.co/nNH0dSV5/IMG-20261215-WA0112.jpg",
+"https://i.ibb.co/h1g5RYN7/IMG-20261215-WA0111.jpg",
+"https://i.ibb.co/8g9qYBzw/IMG-20261215-WA0113.jpg",
+"https://i.ibb.co/gLSBzTCQ/IMG-20261215-WA0115.jpg",
+"https://i.ibb.co/TBLnfy5x/IMG-20261215-WA0104.jpg"
+]},
+/* LUXURY SHADDA */
+{category:"Luxury Shadda",images:[
+"https://i.ibb.co/j9TP7JSM/IMG-20261215-WA0152.jpg",
+"https://i.ibb.co/0RBXyL6D/IMG-20261215-WA0146.jpg",
+"https://i.ibb.co/tpTF1jhx/IMG-20261215-WA0148.jpg",
+"https://i.ibb.co/GQX9xWfH/IMG-20261215-WA0150.jpg",
+"https://i.ibb.co/7xNdfZ3F/IMG-20261215-WA0142.jpg",
+"https://i.ibb.co/1jJb42k/IMG-20261215-WA0144.jpg",
+"https://i.ibb.co/qMR8wkhv/IMG-20261215-WA0147.jpg",
+"https://i.ibb.co/XZZGfkxc/IMG-20261215-WA0145.jpg",
+"https://i.ibb.co/TMgTy90z/IMG-20261215-WA0149.jpg",
+"https://i.ibb.co/GfWcht2X/IMG-20261215-WA0166.jpg",
+"https://i.ibb.co/YFs4nrBX/IMG-20261215-WA0141.jpg",
+"https://i.ibb.co/NgtG15mY/IMG-20261215-WA0143.jpg",
+"https://i.ibb.co/BkkNZYP/IMG-20261215-WA0165.jpg",
+"https://i.ibb.co/S7ZZ5qWZ/IMG-20261215-WA0163.jpg",
+"https://i.ibb.co/jZVcGk87/IMG-20261215-WA0164.jpg",
+"https://i.ibb.co/dy1NNDG/IMG-20261215-WA0160.jpg",
+"https://i.ibb.co/KxJwCpdv/IMG-20261215-WA0156.jpg",
+"https://i.ibb.co/PZ6GVph6/IMG-20261215-WA0155.jpg",
+"https://i.ibb.co/2YgqhMP1/IMG-20261215-WA0162.jpg",
+"https://i.ibb.co/hFCph93Q/IMG-20261215-WA0161.jpg",
+"https://i.ibb.co/XrmCKNM4/IMG-20261215-WA0158.jpg",
+"https://i.ibb.co/1tcJ4Swh/IMG-20261215-WA0157.jpg",
+"https://i.ibb.co/VpwP4rDs/IMG-20261215-WA0159.jpg",
+"https://i.ibb.co/j91bMPK3/IMG-20261215-WA0153.jpg",
+"https://i.ibb.co/PspBn268/IMG-20261215-WA0154.jpg",
+"https://i.ibb.co/h1f263dh/IMG-20261215-WA0177.jpg",
+"https://i.ibb.co/Y437LqtH/IMG-20261215-WA0180.jpg",
+"https://i.ibb.co/6RFsbrgC/IMG-20261215-WA0183.jpg",
+"https://i.ibb.co/SXMrrWFx/IMG-20261215-WA0179.jpg",
+"https://i.ibb.co/5W37s0gw/IMG-20261215-WA0175.jpg",
+"https://i.ibb.co/cG4hdds/IMG-20261215-WA0174.jpg",
+"https://i.ibb.co/Swx3cz0d/IMG-20261215-WA0176.jpg",
+"https://i.ibb.co/WNf08TSL/IMG-20261215-WA0167.jpg",
+"https://i.ibb.co/yLCXDs6/IMG-20261215-WA0173.jpg",
+"https://i.ibb.co/ZzmVPBZP/IMG-20261215-WA0172.jpg",
+"https://i.ibb.co/PzmYZT8z/IMG-20261215-WA0171.jpg",
+"https://i.ibb.co/B2PM03VH/IMG-20261215-WA0169.jpg",
+"https://i.ibb.co/C3hdhtT0/IMG-20261215-WA0168.jpg",
+"https://i.ibb.co/RpN3gqPM/IMG-20261215-WA0198.jpg",
+"https://i.ibb.co/Xf0LQgyp/IMG-20261215-WA0170.jpg",
+"https://i.ibb.co/TD0b9vSD/IMG-20261215-WA0192.jpg",
+"https://i.ibb.co/W4ygCPgZ/IMG-20261215-WA0191.jpg",
+"https://i.ibb.co/LDsyynJL/IMG-20261215-WA0190.jpg"
+]},
+/* LUXURY GANA KAMFALA STONE */
+{category:"Luxury Gana Kamfala Stone",images:[
+"https://i.ibb.co/cKNTxjCF/IMG-20261215-WA0133.jpg",
+"https://i.ibb.co/YTdhGN8k/IMG-20261215-WA0136.jpg",
+"https://i.ibb.co/8g9jFVgK/IMG-20261215-WA0134.jpg",
+"https://i.ibb.co/kWhN9wx/IMG-20261215-WA0135.jpg",
+"https://i.ibb.co/dwR3dLMC/IMG-20261215-WA0137.jpg",
+"https://i.ibb.co/35T2yP13/IMG-20261215-WA0138.jpg",
+"https://i.ibb.co/RGWwVNvk/IMG-20261215-WA0139.jpg",
+"https://i.ibb.co/gZh2Dc75/IMG-20261215-WA0124.jpg",
+"https://i.ibb.co/Pv06mkc5/IMG-20261215-WA0127.jpg",
+"https://i.ibb.co/4ggXHhyk/IMG-20261215-WA0126.jpg",
+"https://i.ibb.co/fd5fxS6h/IMG-20261215-WA0120.jpg",
+"https://i.ibb.co/N086LKr/IMG-20261215-WA0122.jpg",
+"https://i.ibb.co/LX9hQRjG/IMG-20261215-WA0121.jpg",
+"https://i.ibb.co/5h0H37ZY/IMG-20261215-WA0130.jpg",
+"https://i.ibb.co/qLnvd3rw/IMG-20261215-WA0125.jpg",
+"https://i.ibb.co/Ld7Zg9W3/IMG-20261215-WA0129.jpg",
+"https://i.ibb.co/BVRY0mP6/IMG-20261215-WA0128.jpg",
+"https://i.ibb.co/6cGLF2q5/IMG-20261215-WA0117.jpg",
+"https://i.ibb.co/6RvK46Ty/IMG-20261215-WA0118.jpg",
+"https://i.ibb.co/wrPGCQWG/IMG-20261215-WA0116.jpg",
+"https://i.ibb.co/bR2QjFSt/IMG-20261215-WA0119.jpg"
+]},
+/* LUXURY MEN JALLABIYA */
+{category:"Luxury Men Jallabiya",images:[
+"https://i.ibb.co/JRWMTjs9/IMG-20261215-WA0140.jpg",
+"https://i.ibb.co/4wm6zWTM/IMG-20261215-WA0093.jpg",
+"https://i.ibb.co/HfZgxTkN/IMG-20261215-WA0091.jpg",
+"https://i.ibb.co/FqJ697MR/IMG-20261215-WA0089.jpg",
+"https://i.ibb.co/gFXLBy7Y/IMG-20261215-WA0090.jpg",
+"https://i.ibb.co/992XksKW/IMG-20261215-WA0088.jpg",
+"https://i.ibb.co/gMbKQ0ZF/IMG-20261215-WA0085.jpg",
+"https://i.ibb.co/0jxvmfgb/IMG-20261215-WA0087.jpg",
+"https://i.ibb.co/x8GfGjrJ/IMG-20261215-WA0086.jpg",
+"https://i.ibb.co/HpMHPvnB/IMG-20261215-WA0084.jpg",
+"https://i.ibb.co/4w2V2hLs/IMG-20261215-WA0082.jpg",
+"https://i.ibb.co/nqLbv6RK/IMG-20261215-WA0083.jpg",
+"https://i.ibb.co/cKWv4smD/IMG-20261215-WA0081.jpg"
+]},
+/* LUXURY ABAYA */
+{category:"Luxury Abaya",images:[
+"https://i.ibb.co/s9PxtK2h/IMG-20261215-WA0102.jpg",
+"https://i.ibb.co/cS2HV08P/IMG-20261215-WA0103.jpg",
+"https://i.ibb.co/BS2Kwvn/IMG-20261215-WA0097.jpg",
+"https://i.ibb.co/7dH3n14t/IMG-20261215-WA0098.jpg",
+"https://i.ibb.co/mVLYpHXg/IMG-20261206-WA0009.jpg",
+"https://i.ibb.co/HTwqPYD6/IMG-20261206-WA0007.jpg",
+"https://i.ibb.co/KjVc1X24/IMG-20261206-WA0008.jpg",
+"https://i.ibb.co/8gTwCQ3t/IMG-20261206-WA0002.jpg",
+"https://i.ibb.co/XrtnWLK6/IMG-20261206-WA0004.jpg",
+"https://i.ibb.co/PGxkmnxh/IMG-20261206-WA0001.jpg",
+"https://i.ibb.co/pjrY9mS5/IMG-20261214-WA0026.jpg",
+"https://i.ibb.co/FkB9pLrj/IMG-20261214-WA0025.jpg",
+"https://i.ibb.co/jvs8wrWd/IMG-20261214-WA0023.jpg",
+"https://i.ibb.co/QjMrxkK3/IMG-20261214-WA0024.jpg",
+"https://i.ibb.co/pBF083y8/IMG-20261214-WA0022.jpg",
+"https://i.ibb.co/xKd7HY6x/IMG-20261214-WA0021.jpg",
+"https://i.ibb.co/hxx0Swhb/IMG-20261214-WA0028.jpg",
+"https://i.ibb.co/ymyG8CgL/IMG-20261214-WA0020.jpg",
+"https://i.ibb.co/gFFXtdZv/IMG-20261214-WA0027.jpg"
+]}
 ];
 
+let activeCategory = "All";
 let cart = [];
 
-const container = document.getElementById("products");
+const categories = ["All", ...products.map(p=>p.category)];
 
-products.forEach((image, index) => {
-  const number = index + 1;
-  const card = document.createElement("div");
-  card.className = "product";
+function getItems(){
+  return products.flatMap(group=>group.images.map((image,index)=>({
+    category:group.category,
+    image,
+    name:group.category+" "+String(index+1).padStart(2,"0")
+  })));
+}
+const allItems=getItems();
 
-  const photo = document.createElement("img");
-  photo.src = image;
-  photo.alt = "A.I Modest Wear product " + number;
-  photo.loading = "lazy";
+function buildCategories(){
+  const box=document.getElementById("categories");
+  box.innerHTML="";
+  categories.forEach(category=>{
+    const button=document.createElement("button");
+    button.textContent=category==="All"?"🌟 All Products":category;
+    if(category===activeCategory)button.classList.add("active");
+    button.onclick=()=>{
+      activeCategory=category;
+      buildCategories();
+      renderProducts();
+    };
+    box.appendChild(button);
+  });
+}
 
-  const title = document.createElement("h3");
-  title.textContent = "Product " + String(number).padStart(2, "0");
+function renderProducts(){
+  const query=document.getElementById("search").value.toLowerCase().trim();
+  const grid=document.getElementById("productGrid");
+  const filtered=allItems.filter(item=>
+    (activeCategory==="All"||item.category===activeCategory)&&
+    (item.name.toLowerCase().includes(query)||item.category.toLowerCase().includes(query))
+  );
+  grid.innerHTML="";
+  if(!filtered.length){
+    grid.innerHTML='<div class="empty">No products found. Try another search.</div>';
+    return;
+  }
+  filtered.forEach(item=>{
+    const card=document.createElement("article");
+    card.className="product";
+    const img=document.createElement("img");
+    img.src=item.image;
+    img.alt=item.name;
+    img.loading="lazy";
+    img.onerror=()=>{img.alt="Image unavailable";img.style.minHeight="210px";};
+    const info=document.createElement("div");
+    info.className="product-info";
+    const title=document.createElement("h3");
+    title.textContent="✨ "+item.name;
+    const price=document.createElement("p");
+    price.textContent="💵 Contact for price";
+    const actions=document.createElement("div");
+    actions.className="product-actions";
+    const order=document.createElement("button");
+    order.className="order";
+    order.textContent="📲 Order";
+    order.onclick=()=>orderProduct(item);
+    const add=document.createElement("button");
+    add.className="add";
+    add.textContent="🛒 Add";
+    add.onclick=()=>addToCart(item);
+    actions.append(order,add);
+    info.append(title,price,actions);
+    card.append(img,info);
+    grid.appendChild(card);
+  });
+}
 
-  const price = document.createElement("p");
-  price.textContent = "Contact for price";
+function whatsapp(message){
+  window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+}
+function orderProduct(item){
+  whatsapp("Hello A.I MODEST WEAR. I am interested in "+item.name+". Please send me the price and details.");
+}
+function addToCart(item){
+  cart.push(item);
+  updateCart();
+  document.getElementById("cartPanel").classList.add("show");
+}
+function removeCart(index){
+  cart.splice(index,1);
+  updateCart();
+}
+function updateCart(){
+  document.getElementById("cartCount").textContent=cart.length;
+  const box=document.getElementById("cartItems");
+  box.innerHTML="";
+  if(!cart.length){
+    box.innerHTML='<p style="color:#aaa">Your cart is empty.</p>';
+    return;
+  }
+  cart.forEach((item,index)=>{
+    const row=document.createElement("div");
+    row.className="cart-item";
+    const name=document.createElement("span");
+    name.textContent=item.name+" — Contact for price";
+    const remove=document.createElement("button");
+    remove.textContent="Remove";
+    remove.onclick=()=>removeCart(index);
+    row.append(name,remove);
+    box.appendChild(row);
+  });
+}
+function showCart(){
+  const panel=document.getElementById("cartPanel");
+  panel.classList.toggle("show");
+  panel.scrollIntoView({behavior:"smooth",block:"center"});
+}
+function checkout(){
+  if(!cart.length){
+    alert("Your cart is empty. Please add a product first.");
+    return;
+  }
+  const list=cart.map((item,index)=>(index+1)+". "+item.name).join("\n");
+  whatsapp("Hello A.I MODEST WEAR. I want to order these products:\n\n"+list+"\n\nPlease confirm availability and prices.");
+}
 
-  const button = document.createElement("button");
-  button.textContent = "Order on WhatsApp";
-  button.addEventListener("click", () => addToCart(number));
+document.getElementById("year").textContent=new Date().getFullYear();
+buildCategories();
+renderProducts();
+updateCart();
 
-  card.append(photo, title, price, button);
-  container.appendChild(card);
-});
-
-function addToCart(number) {
-  cart.push("Product " + String(number).padStart(2, "0"));
-  document.getElementById("cartCount").textContent = cart.length;
-
-  const message = "Hello A.I Modest Wear. I want to order:\n" +
-    cart.map((item, index) => (index + 1) + ". " + item).join("\n");
-
-  document.getElementById("cartLink").href =
-    "https://wa.me/2348143798987?text=" + encodeURIComponent(message);
+if("serviceWorker" in navigator){
+  window.addEventListener("load",()=>{
+    navigator.serviceWorker.register("service-worker.js").catch(error=>console.log("Service worker:",error));
+  });
 }
 </script>
-
 </body>
 </html>
